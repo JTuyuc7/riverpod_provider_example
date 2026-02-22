@@ -37,7 +37,7 @@ class ContactListPage extends ConsumerWidget {
               ref.read(indexProvider.notifier).update((state) => state = value);
             },
             currentIndex: index,
-            backgroundColor: Colors.cyan,
+            backgroundColor: Colors.purple,
             items: const [
               BottomNavigationBarItem(icon: Icon(Icons.list), label: 'All'),
               BottomNavigationBarItem(
